@@ -1,0 +1,13 @@
+{
+  "solidity.compilers": [
+    {
+      "version": "0.8.23",
+      "linux": "0.8.23",
+      "mac": "0.8.23",
+      "windows": "0.8.23",
+      "path": ""
+    }
+  ],
+  "solidity.defaultCompiler": "remote",
+  "solidity.packageDefaultDependenciesDirectory": "web3/node_modules"
+}
